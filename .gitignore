@@ -1,0 +1,15 @@
+# 依赖与构建产物
+node_modules/
+*.tsbuildinfo
+
+# 日志 / 临时文件
+*.log
+.DS_Store
+/tmp/
+
+# 运行时产物（若意外落入项目目录；正常数据在 ~/.pi/agent/session-injector/）
+printing-*.json
+signals/
+sockets/
+*.sock
+*.jsonl

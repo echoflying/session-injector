@@ -1,0 +1,12 @@
+{
+  "name": "pi-session-injector",
+  "version": "1.0.0",
+  "description": "pi 编码代理扩展：跨 session 任务调度器（会话注入 / Unix socket IPC / 看板）",
+  "type": "module",
+  "keywords": ["pi", "coding-agent", "extension", "session", "scheduler"],
+  "license": "MIT",
+  "pi": {
+    "extensions": ["index.ts"]
+  },
+  "files": ["index.ts", "src", "README.md", "docs"]
+}
